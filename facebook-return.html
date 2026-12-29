@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Back to Channel Studio</title>
+</head>
+<body style="font:18px system-ui;max-width:34em;margin:15vh auto;padding:0 20px">
+<p id="t">Taking you back to Channel Studio on this computer.</p>
+<script>
+/* Facebook only returns to https addresses. This page passes its answer on to the app on the same computer and keeps nothing. */
+if (new URLSearchParams(location.search).has("state")) location.replace("http://localhost:8790/facebook/callback" + location.search);
+else document.getElementById("t").textContent = "This page only works as part of connecting Facebook in Channel Studio.";
+</script>
+</body>
+</html>
